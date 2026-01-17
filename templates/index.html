@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% block content %}
+
+  <div class="container my-5">
+    <div class="main-card" id="home">
+      <h1>Text to QR Code Generator</h1>
+      <form action="/" method="POST" id="qrForm">
+        <div class="mb-4">
+          <label for="textInput" class="form-label">Enter Text Here</label>
+          <input
+            type="text"
+            class="form-control"
+            name="text"
+            id="textInput"
+            placeholder="Type your text or URL here..."
+            required
+          />
+        </div>
+        <div class="text-center">
+          <button type="submit" class="btn btn-primary">Generate QR Code</button>
+        </div>
+      </form>
+    </div>
+
+  </div>
+
+{% endblock content %}
